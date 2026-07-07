@@ -1,0 +1,84 @@
+{
+  "best_model": "DecisionTree",
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "train_samples": 2232,
+  "test_samples": 744,
+  "train_test_separated": true,
+  "classification_report": {
+    "Heavy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 171.0
+    },
+    "High": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 80.0
+    },
+    "Low": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 76.0
+    },
+    "Normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 417.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 744.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 744.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      171,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      80,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      76,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      417
+    ]
+  ],
+  "feature_importances": {
+    "Hour": 0.0,
+    "DayEncoded": 0.0,
+    "CarCount": 0.0,
+    "BikeCount": 0.0,
+    "BusCount": 0.18016610377689835,
+    "TruckCount": 0.1794359450729308,
+    "Total": 0.6403979511501708
+  }
+}
